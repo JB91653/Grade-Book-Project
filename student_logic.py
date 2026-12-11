@@ -1,5 +1,5 @@
 from PyQt6 import QtCore, QtWidgets
-from student import Ui_StudentRecord
+from student_gui import Ui_StudentRecord
 from typing import TypedDict
 
 Student_Record = TypedDict(
