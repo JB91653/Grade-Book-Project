@@ -437,6 +437,7 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
         student_id = int(self.Student_Grades_Table.item(row, 0).text())
         try:
             if student_id in self.student_dictionary.keys() and assignment_id in self.assignment_dictionary.keys():
+                print(f'Student - {student_id}, Assignment - {assignment_id}')
                 print('found student id')
                 self.student_dictionary[student_id]['grades'][int(assignment_id)] = int(new_grade)
                 self.write_assignment_data()

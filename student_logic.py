@@ -131,7 +131,7 @@ class New_Student(QtWidgets.QMainWindow, Ui_StudentRecord):
                 'gender': self.comboBox_add_student_gender.currentText().strip(),
                 'notes': self.plainTextEdit_add_student_notes.toPlainText().strip(),
                 'status': self.student_status,
-                'grades': self.grades
+                'grades': self.grades.copy()
             }
 
             for item in (self.lineEdit_add_student_first_name, self.lineEdit_add_student_last_name):
