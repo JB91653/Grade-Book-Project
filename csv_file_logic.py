@@ -15,6 +15,7 @@ class New_CSV(QtWidgets.QMainWindow, Ui_New_CSV):
     def __init__ (self) -> None:
         super().__init__()
         self.setupUi(self)
+        self.setFixedSize(self.size())
 
         self.label_new_file.hide()
 
@@ -112,6 +113,7 @@ class Open_CSV(QtWidgets.QMainWindow, Ui_Open_CSV):
     def __init__ (self) -> None:
         super().__init__()
         self.setupUi(self)
+        self.setFixedSize(self.size())
 
         self.label_open_file.hide()
 

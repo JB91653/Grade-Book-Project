@@ -27,6 +27,7 @@ class Create_Assignments(QtWidgets.QMainWindow, Ui_Assignments):
     def __init__(self, assignment_dictionary, assignment_dictionary_max_id) -> None:
         super().__init__()
         self.setupUi(self)
+        self.setFixedSize(self.size())
         self.assignment_id = self.assignment_id
         self.assignment_status = True
         self.assignment_id = assignment_dictionary_max_id

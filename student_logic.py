@@ -29,6 +29,7 @@ class New_Student(QtWidgets.QMainWindow, Ui_StudentRecord):
     def __init__(self, student_dictionary, student_dictionary_max_id: int) -> None:
         super().__init__()
         self.setupUi(self)
+        self.setFixedSize(self.size())
         self.student_id = self.student_id
         self.student_status = True
         self.grades = {}
