@@ -13,7 +13,7 @@ from PyQt6.QtGui import QPainter, QPolygonF, QPen, QColor, QBrush, QPainterPath
 from assignment_logic import Create_Assignments
 from csv_file_logic import New_CSV, Open_CSV
 from student_logic import New_Student
-from grade_book import Ui_Grade_Book
+from grade_book_gui import Ui_Grade_Book
 
 Assignment_Record = TypedDict(
     'Assignment_Record', {

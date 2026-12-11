@@ -1,5 +1,5 @@
 from PyQt6 import QtCore, QtWidgets
-from assignments import Ui_Assignments
+from assignments_gui import Ui_Assignments
 from typing import TypedDict
 
 Assignment_Record = TypedDict(

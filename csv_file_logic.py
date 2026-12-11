@@ -1,6 +1,6 @@
 import csv
 from PyQt6 import QtCore, QtWidgets
-from new_csv import Ui_New_CSV
+from new_csv_gui import Ui_New_CSV
 from open_csv import Ui_Open_CSV
 
 class New_CSV(QtWidgets.QMainWindow, Ui_New_CSV):
