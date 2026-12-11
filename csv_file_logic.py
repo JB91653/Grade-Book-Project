@@ -5,7 +5,7 @@ from open_csv_gui import Ui_Open_CSV
 
 class New_CSV(QtWidgets.QMainWindow, Ui_New_CSV):
     """
-    This class checks for existing files and creates new grade book CSV files if they don't exist..
+    This class checks for existing files and creates new grade book CSV files if they don't exist.
     """
     new_file_window_closed = QtCore.pyqtSignal()
     window_title = QtCore.pyqtSignal(str)

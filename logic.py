@@ -207,7 +207,6 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
         """
         # Updates open window tracking variable
         self.student_record_window = False
-        # self.write_student_data()
 
     def assignment_record_window_closed(self) -> None:
         """
@@ -215,7 +214,6 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
         """
         # Updates open window tracking variable
         self.assignment_record_window = False
-        # self.write_assignment_data()
 
     def read_student_data(self) -> None:
         """
