@@ -31,7 +31,7 @@ Student_Record = TypedDict(
     'first name': str,
     'last name': str,
     'birthdate': str,
-    'grade level': int,
+    'grade level': str,
     'gender': str,
     'notes': str,
     'status': bool,
@@ -84,6 +84,9 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
         self.actionClose.triggered.connect(self.close)
         self.actionStudent_Data.triggered.connect(self.student_data_table_select)
         self.actionStudent_Grades.triggered.connect(self.student_grades_table_select)
+
+        # Grade table user interface triggers
+        self.Student_Grades_Table.itemChanged.connect(self.update_student_grades)
 
     def closeEvent(self, event) -> None:
         """
@@ -230,7 +233,6 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
                     self.student_dictionary[int(student['student id'])] = student
                     self.student_dictionary_keys.append(int(student['student id']))
                     student['student id'] = int(student['student id'])
-                    student['grade level'] = int(student['grade level'])
                     grades_text = student.get('grades', '').strip()
                     student['grades'] = ast.literal_eval(grades_text) if grades_text else {}
                     student['status'] = ast.literal_eval(student['status']) if student['status'] else student['status']
@@ -266,7 +268,7 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
 
     def update_window_title(self, window_title: str) -> None:
         """
-        This function sets the grade book window title and enables menu options that were unavailable before a file was opened..
+        This function sets the grade book window title and enables menu options that were unavailable before a file was opened.
         :param window_title: grade book window title.
         """
         self.setWindowTitle(window_title)
@@ -426,14 +428,17 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
         :param item: student grade entered by the user in the grade table.
         """
         # Determines location of updated cell in table.
+        print('updating student grades')
         row = item.row()
         column = item.column()
         new_grade = item.text()
         column_header = self.Student_Grades_Table.horizontalHeaderItem(column)
         assignment_id = column_header.text().split(" - ", 1)[0].strip()
-        student_id = self.Student_Grades_Table.item(row, 0).text()
+        assignment_id = int(assignment_id)
+        student_id = int(self.Student_Grades_Table.item(row, 0).text())
         try:
             if student_id in self.student_dictionary.keys() and assignment_id in self.assignment_dictionary.keys():
+                print('found student id')
                 self.student_dictionary[student_id]['grades'][int(assignment_id)] = int(new_grade)
                 self.write_assignment_data()
                 self.populate_student_grades_table()
@@ -548,9 +553,6 @@ class Logic(QtWidgets.QMainWindow, Ui_Grade_Book):
 
         # Turn on itemChanged event signals for user input from grade table.
         self.Student_Grades_Table.blockSignals(False)
-
-        # Grade table user interface triggers
-        self.Student_Grades_Table.itemChanged.connect(self.update_student_grades)
 
     def populate_student_data_table(self) -> None:
         """

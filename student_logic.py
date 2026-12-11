@@ -7,7 +7,7 @@ Student_Record = TypedDict(
     'first name': str,
     'last name': str,
     'birthdate': str,
-    'grade level': int,
+    'grade level': str,
     'gender': str,
     'notes': str,
     'status': bool,
@@ -111,7 +111,7 @@ class New_Student(QtWidgets.QMainWindow, Ui_StudentRecord):
         """
         if (
                 self.lineEdit_add_student_first_name.text().strip() == "" or self.lineEdit_add_student_last_name.text().strip() == ""
-                or self.lineEdit_add_student_grade_level.text().strip() == ""):
+                or self.comboBox_add_student_gender.currentText().strip() == "Gender") or self.comboBox_add_student_grade_level.currentText().strip() == "Grade Level":
             for label in (self.label_add, self.label_add_2, self.label_add_3, self.label_add_4, self.label_add_5,
                           self.label_add_6):
                 label.show()
@@ -126,16 +126,17 @@ class New_Student(QtWidgets.QMainWindow, Ui_StudentRecord):
                 'first name': self.lineEdit_add_student_first_name.text().strip(),
                 'last name': self.lineEdit_add_student_last_name.text().strip(),
                 'birthdate': birthdate,
-                'grade level': int(self.lineEdit_add_student_grade_level.text().strip()),
-                'gender': self.lineEdit_add_student_gender.text().strip(),
+                'grade level': self.comboBox_add_student_grade_level.currentText().strip(),
+                'gender': self.comboBox_add_student_gender.currentText().strip(),
                 'notes': self.plainTextEdit_add_student_notes.toPlainText().strip(),
                 'status': self.student_status,
                 'grades': self.grades
             }
 
-            for item in (self.lineEdit_add_student_first_name, self.lineEdit_add_student_last_name,
-                         self.lineEdit_add_student_grade_level, self.lineEdit_add_student_gender):
+            for item in (self.lineEdit_add_student_first_name, self.lineEdit_add_student_last_name):
                 item.clear()
+            self.comboBox_add_student_grade_level.setCurrentText("Grade Level")
+            self.comboBox_add_student_gender.setCurrentText("Gender")
             self.dateEdit_add_birthdate.setDate(QtCore.QDate(2000, 1, 1))
             self.plainTextEdit_add_student_notes.setPlainText("")
             self.lineEdit_add_student_first_name.setFocus()
@@ -157,17 +158,18 @@ class New_Student(QtWidgets.QMainWindow, Ui_StudentRecord):
             'first name': self.lineEdit_modify_student_first_name.text().strip(),
             'last name': self.lineEdit_modify_student_last_name.text().strip(),
             'birthdate': birthdate,
-            'grade level': int(self.lineEdit_modify_student_grade_level.text().strip()),
-            'gender': self.lineEdit_modify_student_gender.text().strip(),
+            'grade level': self.comboBox_modify_student_grade_level.currentText().strip(),
+            'gender': self.comboBox_modify_student_gender.currentText().strip(),
             'notes': self.plainTextEdit_modify_student_notes.toPlainText().strip(),
             'status': self.student_status,
             'grades': self.grades
         }
 
-        for item in (self.lineEdit_modify_student_first_name, self.lineEdit_modify_student_last_name,
-                     self.lineEdit_modify_student_grade_level, self.lineEdit_modify_student_gender):
+        for item in (self.lineEdit_modify_student_first_name, self.lineEdit_modify_student_last_name):
             item.clear()
 
+        self.comboBox_modify_student_grade_level.setCurrentText("Grade Level")
+        self.comboBox_modify_student_gender.setCurrentText("Gender")
         self.dateEdit_modify_birthdate.setDate(QtCore.QDate(2000, 1, 1))
         self.plainTextEdit_modify_student_notes.setPlainText("")
         self.lineEdit_modify_student_first_name.setFocus()
