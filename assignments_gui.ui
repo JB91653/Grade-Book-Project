@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Assignments</class>
+ <widget class="QWidget" name="Assignments">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>384</width>
+    <height>362</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Assignments</string>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>381</width>
+     <height>361</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="Initial_page">
+    <widget class="QComboBox" name="comboBox_initial">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>19</y>
+       <width>301</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="editable">
+      <bool>false</bool>
+     </property>
+     <item>
+      <property name="text">
+       <string>Choose an option to begin</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Add Assignment</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Modify Assignment</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Delete Assignment</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QPushButton" name="button_continue_initial">
+     <property name="geometry">
+      <rect>
+       <x>77</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Continue</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_select_initial">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>230</y>
+       <width>241</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Must select an assignment to continue</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_cancel_initial">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="add_page">
+    <widget class="QLineEdit" name="lineEdit_add_assignment_name">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>20</y>
+       <width>301</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Enter assignment name</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_add_points_possible">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>100</y>
+       <width>301</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Enter assignment points possible</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_back_add">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>260</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Back</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_cancel_add">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_save_add">
+     <property name="geometry">
+      <rect>
+       <x>77</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Save</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_add">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>230</y>
+       <width>241</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Must fill in all fields to add assignment</string>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="plainTextEdit_add_assignment_notes">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>140</y>
+       <width>301</width>
+       <height>80</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>Notes</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_add_due_date">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>50</y>
+       <width>91</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Due Date:</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QDateEdit" name="dateEdit_add_due_date">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>60</y>
+       <width>231</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="maximumDate">
+      <date>
+       <year>2100</year>
+       <month>12</month>
+       <day>31</day>
+      </date>
+     </property>
+     <property name="minimumDate">
+      <date>
+       <year>1900</year>
+       <month>1</month>
+       <day>1</day>
+      </date>
+     </property>
+     <property name="displayFormat">
+      <string>MMMM dd, yyyy</string>
+     </property>
+     <property name="calendarPopup">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="modify_page">
+    <widget class="QComboBox" name="comboBox_modify">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>20</y>
+       <width>301</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="editable">
+      <bool>false</bool>
+     </property>
+     <item>
+      <property name="text">
+       <string>Choose assignment to modify</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLabel" name="label_modify">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>230</y>
+       <width>241</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Must select an assignment to modify</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_back_modify">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>260</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Back</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_continue_modify">
+     <property name="geometry">
+      <rect>
+       <x>77</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Continue</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_cancel_modify">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="modify_page_2">
+    <widget class="QLineEdit" name="lineEdit_modify_assignment_name">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>20</y>
+       <width>301</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Enter assignment name</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_save_modify">
+     <property name="geometry">
+      <rect>
+       <x>77</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Save</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_back_modify_2">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>260</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Back</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_cancel_modify_2">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_modify_points_possible">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>100</y>
+       <width>301</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Enter assignment points possible</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_modify_2">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>230</y>
+       <width>261</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Must fill in all fields to modify assignment</string>
+     </property>
+    </widget>
+    <widget class="QPlainTextEdit" name="plainTextEdit_modify_assignment_notes">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>140</y>
+       <width>301</width>
+       <height>80</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>Notes</string>
+     </property>
+    </widget>
+    <widget class="QDateEdit" name="dateEdit_modify_due_date">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>60</y>
+       <width>231</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="maximumDate">
+      <date>
+       <year>2100</year>
+       <month>12</month>
+       <day>31</day>
+      </date>
+     </property>
+     <property name="minimumDate">
+      <date>
+       <year>1900</year>
+       <month>1</month>
+       <day>1</day>
+      </date>
+     </property>
+     <property name="displayFormat">
+      <string>MMMM dd, yyyy</string>
+     </property>
+     <property name="calendarPopup">
+      <bool>true</bool>
+     </property>
+     <property name="date">
+      <date>
+       <year>1900</year>
+       <month>1</month>
+       <day>1</day>
+      </date>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_add_due_date_2">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>50</y>
+       <width>91</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Due Date:</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="delete_page">
+    <widget class="QComboBox" name="comboBox_delete">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>20</y>
+       <width>301</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="editable">
+      <bool>false</bool>
+     </property>
+     <item>
+      <property name="text">
+       <string>Choose assignment to delete</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLabel" name="label_delete">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>230</y>
+       <width>241</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Must select an assignment to delete</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_back_delete">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>260</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Back</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_cancel_delete">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_continue_delete">
+     <property name="geometry">
+      <rect>
+       <x>77</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Continue</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="delete_page_2">
+    <widget class="QPushButton" name="button_delete">
+     <property name="geometry">
+      <rect>
+       <x>77</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Delete</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_cancel_delete_2">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>300</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_delete_2">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>20</y>
+       <width>301</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Are you sure you want to delete this assignment?</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="button_back_delete_2">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>260</y>
+       <width>113</width>
+       <height>32</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Back</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_delete_3">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>100</y>
+       <width>301</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Are you sure you want to delete this assignment?</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_delete_4">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>60</y>
+       <width>301</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Are you sure you want to delete this assignment?</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>comboBox_initial</tabstop>
+  <tabstop>button_continue_initial</tabstop>
+  <tabstop>button_cancel_initial</tabstop>
+  <tabstop>lineEdit_add_assignment_name</tabstop>
+  <tabstop>dateEdit_add_due_date</tabstop>
+  <tabstop>lineEdit_add_points_possible</tabstop>
+  <tabstop>plainTextEdit_add_assignment_notes</tabstop>
+  <tabstop>button_back_add</tabstop>
+  <tabstop>button_save_add</tabstop>
+  <tabstop>button_cancel_add</tabstop>
+  <tabstop>comboBox_modify</tabstop>
+  <tabstop>button_back_modify</tabstop>
+  <tabstop>button_continue_modify</tabstop>
+  <tabstop>button_cancel_modify</tabstop>
+  <tabstop>lineEdit_modify_assignment_name</tabstop>
+  <tabstop>dateEdit_modify_due_date</tabstop>
+  <tabstop>lineEdit_modify_points_possible</tabstop>
+  <tabstop>plainTextEdit_modify_assignment_notes</tabstop>
+  <tabstop>button_back_modify_2</tabstop>
+  <tabstop>button_save_modify</tabstop>
+  <tabstop>button_cancel_modify_2</tabstop>
+  <tabstop>comboBox_delete</tabstop>
+  <tabstop>button_back_delete</tabstop>
+  <tabstop>button_continue_delete</tabstop>
+  <tabstop>button_cancel_delete</tabstop>
+  <tabstop>button_back_delete_2</tabstop>
+  <tabstop>button_delete</tabstop>
+  <tabstop>button_cancel_delete_2</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
